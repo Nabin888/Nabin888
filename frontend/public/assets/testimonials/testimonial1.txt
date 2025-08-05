@@ -1,0 +1,7 @@
+PLACEHOLDER FOR TESTIMONIAL IMAGE 1
+
+Please replace this file with the actual image file (JPG, PNG, or SVG format).
+
+This should be the image of the young man with East Asian appearance in formal attire (dark green/teal blazer, white shirt, dark tie) against a white background.
+
+Recommended filename: testimonial1.jpg 

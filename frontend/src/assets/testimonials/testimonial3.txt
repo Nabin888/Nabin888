@@ -1,0 +1,7 @@
+PLACEHOLDER FOR TESTIMONIAL IMAGE 3
+
+Please replace this file with the actual image file (JPG, PNG, or SVG format).
+
+This should be the image of the young man with dark hair, mustache, and light beard wearing a dark green polo shirt against a soft grey background.
+
+Recommended filename: testimonial3.jpg 

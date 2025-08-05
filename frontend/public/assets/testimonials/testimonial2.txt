@@ -1,0 +1,7 @@
+PLACEHOLDER FOR TESTIMONIAL IMAGE 2
+
+Please replace this file with the actual image file (JPG, PNG, or SVG format).
+
+This should be the image of the person in a dark hooded sweatshirt with reflective blue sunglasses, working on a laptop in a futuristic digital environment.
+
+Recommended filename: testimonial2.jpg 

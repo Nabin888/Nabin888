@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure clouds are visible and animate smoothly */
+.animate-cloud-slow {
+  animation: cloudMove 60s linear infinite;
+}
+.animate-cloud-medium {
+  animation: cloudMove 40s linear infinite;
+}
+.animate-cloud-fast {
+  animation: cloudMove 25s linear infinite;
+}
+@keyframes cloudMove {
+  0% { transform: translateX(-20vw); }
+  100% { transform: translateX(100vw); }
+}
+
+/* Make sure clouds are always behind content */
+.cloud-bg {
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Optional: Make sure main content is above clouds */
+.main-content {
+  position: relative;
+  z-index: 10;
+}
+
+/* Blob animation for pricing page */
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
